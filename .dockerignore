@@ -1,0 +1,4 @@
+# Fichier .dockerignore
+.git
+.github
+tests
