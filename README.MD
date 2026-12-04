@@ -9,7 +9,7 @@ Page web qui liste vos tâches et vous permet de les gerer.
 - M3 · JavaScript: feature-js script.js (GOHOUROU ARTHUR OTHNIEL ID= gohourouarthurothniel-oss)
 - M4 · Intégration: feature-readme README.md (GOHOUROU ARTHUR OTHNIEL ID= gohourouarthurothniel-oss)
 
-# COMMANDE DOCKER:
+# COMMANDES DOCKER:
 
 - docker compose up -d --build
 - docker compose down
